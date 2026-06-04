@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from MyWebApps.MNGTournament.views import list_teams_json, list_players_json
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api/teams/', list_teams_json, name='list_teams_json'),
+    path('api/players/', list_players_json, name='list_players_json'),
 ]
